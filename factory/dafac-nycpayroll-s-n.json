@@ -1,0 +1,15 @@
+{
+	"name": "dafac-nycpayroll-s-n",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "56fd0be4-58a7-4a1e-9eaf-6ea2f0dc0041",
+		"tenantId": "f958e84a-92b8-439f-a62d-4f45996b6d07"
+	}
+}
